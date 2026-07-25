@@ -1,0 +1,6 @@
+cart = {"Apple": 100, "Milk": 20, "Bread": 40}
+cart["Coffee"] = 200
+print("Cart items:", cart)
+max_price = max(cart.values())
+print("Highest price found: rs", max_price)
+print("Total price: rs", sum(cart.values()))
